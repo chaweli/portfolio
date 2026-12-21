@@ -56,7 +56,6 @@ document.addEventListener("DOMContentLoaded", function () {
             btn.textContent = "Envoi en cours...";
         }
 
-        // Supprimer un ancien message de statut s'il existe
         let status = form.querySelector(".form-status-msg");
         if (!status) {
             status = document.createElement("p");
@@ -66,24 +65,31 @@ document.addEventListener("DOMContentLoaded", function () {
             form.appendChild(status);
         }
 
-        const formData = new FormData(form);
+        const data = Object.fromEntries(new FormData(form).entries());
+        data._captcha = "false";
+
         fetch("https://formsubmit.co/ajax/9ba5604d910e38d2efd4eec81f485bec", {
             method: "POST",
-            headers: { "Accept": "application/json" },
-            body: formData
+            headers: {
+                "Content-Type": "application/json",
+                "Accept": "application/json"
+            },
+            body: JSON.stringify(data)
         })
         .then(function (res) {
-            if (!res.ok) throw new Error("Erreur serveur");
-            return res.json();
+            return res.json().then(function (json) {
+                if (!res.ok) throw new Error(json.message || "Erreur serveur");
+                return json;
+            });
         })
         .then(function () {
             status.style.color = "#22c55e";
             status.textContent = "Message envoyé ! Merci, je vous réponds bientôt.";
             form.reset();
         })
-        .catch(function () {
+        .catch(function (err) {
             status.style.color = "#ef4444";
-            status.textContent = "Erreur lors de l'envoi. Veuillez réessayer dans quelques instants.";
+            status.textContent = "Erreur : " + (err.message || "Veuillez réessayer plus tard.");
         })
         .finally(function () {
             if (btn) {
@@ -96,6 +102,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 </body>
 </html>
+
 
 
 
