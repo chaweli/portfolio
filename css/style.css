@@ -1,0 +1,179 @@
+﻿:root{--ink:#161616;--char:#1f1f1f;--teal:#0f5c5c;--orange:#ff7a1f;--paper:#efe9df;--mute:#a9a39a}
+body{background:var(--ink);color:var(--paper);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.65}
+h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400}
+a{color:var(--orange)}a:hover{color:#ffa35c}
+.text-mute{color:var(--mute)}
+.navbar{background:rgba(22,22,22,.92);border-bottom:1px solid #2c2c2c}
+.navbar .nav-link{color:var(--mute)}
+.navbar .nav-link.active,.navbar .nav-link:hover{color:var(--orange)}
+.navbar-brand{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--paper)}
+.btn-orange{background:var(--orange);border-color:var(--orange);color:#161616;font-weight:600}
+.btn-orange:hover{background:#ffa35c;border-color:#ffa35c;color:#161616}
+.btn-line{border:1px solid var(--orange);color:var(--orange)}
+.btn-line:hover{background:var(--orange);color:#161616}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.hero{min-height:100vh;display:flex;align-items:center;text-align:center;
+background:linear-gradient(180deg,transparent 60%,var(--ink) 100%),
+radial-gradient(circle at 50% 0,rgba(255,122,31,.65),transparent 45%),
+repeating-linear-gradient(100deg,transparent 0 70px,rgba(255,122,31,.8) 72px 75px,transparent 79px 140px),
+linear-gradient(120deg,#0f5c5c 0%,#0a2f33 50%,#1a1a1a 100%)}
+.hero .hello{font-size:clamp(2rem,5vw,3rem)}
+.avatar{width:180px;height:180px;border-radius:50%;border:3px solid var(--orange);background:var(--char);
+display:inline-flex;align-items:center;justify-content:center;font:2.2rem 'Cormorant Garamond',serif;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.big-title{font-weight:700;font-size:clamp(3.5rem,14vw,10rem);line-height:.9;letter-spacing:-.03em}
+.big-title span{color:var(--orange)}
+.jumbo{background:rgba(22,22,22,.72);border:1px solid #333;backdrop-filter:blur(4px);max-width:760px;margin:0 auto}
+.section{padding:5rem 0}
+.section.alt{background:var(--char)}
+.section h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:2rem}
+.skill{text-align:center;color:var(--paper)}
+.skill i{font-size:2.2rem;color:var(--orange);display:block;margin-bottom:.4rem}
+.card-dark{background:var(--char);border:1px solid #333;color:var(--paper);height:100%}
+.card-dark .card-header{background:linear-gradient(120deg,var(--teal),#0a2f33);border:0;height:110px;display:flex;align-items:flex-end;font:1.4rem 'Cormorant Garamond',serif}
+.badge-tech{border:1px solid var(--orange);color:var(--orange);font-weight:400;margin:0 .25rem .25rem 0}
+.slide{min-height:300px;padding:3rem;background:linear-gradient(120deg,var(--teal),#0a2f33 60%,#1a1a1a);border:1px solid #333}
+.carousel-indicators [data-bs-target]{background-color:var(--orange)}
+.modal-content{background:var(--char);border:1px solid var(--orange)}
+.timeline{border-left:2px solid var(--orange);padding-left:1.5rem}
+.timeline .item{margin-bottom:2rem;position:relative}
+.timeline .item::before{content:"";position:absolute;left:-1.9rem;top:.6rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--orange)}
+.form-control{background:var(--ink);border-color:#444;color:var(--paper)}
+.form-control:focus{background:var(--ink);color:var(--paper);border-color:var(--orange);box-shadow:none}
+footer{border-top:1px solid #2c2c2c;padding:2rem 0;color:var(--mute)}
+footer a{margin:0 .6rem;font-size:1.3rem}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Images des slides du carrousel */
+.slide-img{width:100%;height:340px;object-fit:cover;object-position:center;border-radius:.5rem;border:1px solid #333}
+.carousel-inner .slide{padding:0;background:transparent;border:0;min-height:auto}
+
+/* Carrousel avec les visuels illustrés */
+.carousel {
+    max-width: 960px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.carousel-inner {
+    border-radius: 12px;
+}
+.slide-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.carousel-control-prev, .carousel-control-next {
+    width: 8%;
+    opacity: 0.8;
+}
+.carousel-control-prev:hover, .carousel-control-next:hover {
+    opacity: 1;
+}
+
+/* Carrousel avec les visuels illustrés */
+.carousel {
+    max-width: 960px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.carousel-inner {
+    border-radius: 12px;
+}
+.slide-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.carousel-control-prev, .carousel-control-next {
+    width: 8%;
+    opacity: 0.8;
+}
+.carousel-control-prev:hover, .carousel-control-next:hover {
+    opacity: 1;
+}
+
+html { scroll-behavior: smooth; }
+#pfe, #meteo, #flask { display: block; position: relative; top: -100px; visibility: hidden; }
+
+/* Vrai bouton Details sous chaque slide */
+.slide-actions {
+    text-align: center;
+    margin-top: 12px;
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 10;
+}
+.btn-orange {
+    background-color: #ff7a1f;
+    color: #161616;
+    font-weight: 700;
+    padding: 10px 28px;
+    border-radius: 8px;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s, background-color 0.2s;
+}
+.btn-orange:hover {
+    background-color: #ff944d;
+    color: #000;
+    transform: translateY(-2px);
+}
+.projet-highlight {
+    outline: 2px solid #ff7a1f !important;
+    box-shadow: 0 0 22px rgba(255, 122, 31, 0.5) !important;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+}
+
+/* Zone cliquable transparente par-dessus le bouton "Details" de l'image */
+.carousel-item {
+    position: relative;
+}
+.hotspot-btn {
+    position: absolute;
+    display: block;
+    z-index: 15;
+    cursor: pointer;
+    /* Decommente la ligne ci-dessous si tu veux voir le cadre rouge pour ajuster la position */
+    border: none; background: transparent;
+}
+/* Positions exactes (%) pour chaque image */
+.hotspot-aws   { left: 8.2%; top: 62%; width: 9.2%; height: 8.2%; }
+.hotspot-meteo { left: 8.2%; top: 62%; width: 9.2%; height: 8.2%; }
+.hotspot-flask { left: 7.8%; top: 61%; width: 9.0%; height: 8.2%; }
+
+
+
+
+/* Arriere-plans illustres pour les en-tetes des cartes projets */
+.card-header-pfe {
+    background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-pfe.webp') center right/cover no-repeat !important;
+}
+.card-header-meteo {
+    background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-meteo.webp') center right/cover no-repeat !important;
+}
+.card-header-flask {
+    background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-flask.webp') center right/cover no-repeat !important;
+}
+.card-header-virtualbox {
+    background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-virtualbox.webp') center right/cover no-repeat !important;
+}
+.card-header-zoo {
+    background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-zoo.webp') center right/cover no-repeat !important;
+}
+.card-header-bateaux {
+    background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-bateaux.webp') center right/cover no-repeat !important;
+}
+/* Fin arriere-plans illustres */
