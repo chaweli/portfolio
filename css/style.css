@@ -185,3 +185,4 @@ html { scroll-behavior: smooth; }
 .card-header-parc {
     background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-parc.webp') center right/cover no-repeat !important;
 }
+
