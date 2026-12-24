@@ -177,3 +177,11 @@ html { scroll-behavior: smooth; }
     background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-bateaux.webp') center right/cover no-repeat !important;
 }
 /* Fin arriere-plans illustres */
+
+/* Nouveaux projets : Dodge the Creeps & Gestion d'un parc reseau */
+.card-header-dodge {
+    background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-dodge.webp') center right/cover no-repeat !important;
+}
+.card-header-parc {
+    background: linear-gradient(90deg, rgba(8, 35, 38, 0.92) 0%, rgba(8, 35, 38, 0.45) 55%, rgba(8, 35, 38, 0.1) 100%), url('../card-parc.webp') center right/cover no-repeat !important;
+}
